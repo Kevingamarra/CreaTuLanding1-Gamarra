@@ -45,7 +45,7 @@ nav.navbar[class*="bg-"],
   padding-block: .5rem;
 }
 
-/* Texto con contraste de tu paleta */
+/* Texto con contraste  */
 .navbar .navbar-brand,
 .navbar .nav-link {
   color: #bc3662 !important;
@@ -84,7 +84,7 @@ header.navbar .container{
 
 /* ---CARRUSELES (Swiper) + CARDS---*/
 
-/* Tamaños de slide por breakpoint (usar width, no min-width) */
+/* Tamaños de slide por breakpoint */
 @media (max-width: 575.98px) {
   .products-row .swiper-slide { width: 78vw; }
 }
@@ -403,10 +403,13 @@ header.navbar .container{
 }
 
 /* Mobile: asegurar que se vean los títulos de la sección de info */
-@media (max-width: 575.98px){
-    visibility: visible !important; /* anula el hidden inicial de WOW */
-    opacity: 1 !important;          /* por si la animación no corre */
+   /* por si la animación no corre */
+  @media (max-width: 575.98px){
+  .wow {
+    visibility: visible !important;
+    opacity: 1 !important;
   }
+}
 
 /* Mobile: recuperar títulos de secciones principales */
 @media (max-width: 575.98px){
@@ -491,7 +494,7 @@ header.navbar .container{
   outline-offset: 3px;
 }
 
-/* Título debajo del hero (como el proyecto viejo) */
+/* Título debajo del hero */
 .hero-title{
   background: #fff;
   padding: 28px 0;

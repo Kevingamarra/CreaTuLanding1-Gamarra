@@ -55,7 +55,7 @@ export default function CartOffcanvas({
       }
     }
 
-    // ✅ 1:1 con tu app.js viejo:
+    
     const totalTxt = formatAR(total);
     const lines = cart.map((p) => `• ${p.name} — ${formatAR(p.price)}`).join("\n");
 

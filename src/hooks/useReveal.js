@@ -5,7 +5,6 @@ export default function useReveal(selector = ".reveal") {
     const els = Array.from(document.querySelectorAll(selector));
     if (!els.length) return;
 
-    // Si el browser no soporta IO, no rompemos nada
     if (!("IntersectionObserver" in window)) return;
 
     const io = new IntersectionObserver(

@@ -1,6 +1,3 @@
-// AUTO-GENERADO desde Entregable2Gamarra/assets/js/app.js
-// NO edites a mano: re-corré tools/import_catalog.mjs
-
 export const productosFrescor = [
   { id:'pf1',  name:'Pitangá Frescor',   price:13999, img:'/img/productos/perfumeria/femenina/perfumeria-femenina-1.jpg',  category:'perfumeria', subcat:'Frescor', aromas:['Cítrico','Verde','Fresco'] },
   { id:'pf21', name:'Frescor Ishpink',   price:23000,     img:'/img/productos/perfumeria/femenina/perfumeria-femenina-21.jpg', category:'perfumeria', subcat:'Frescor', aromas:['Floral','Especiado suave','Herbal'] },
